@@ -38,7 +38,7 @@ Open for educational use.
 # diabetes-prediction
 Diabetes prediction using ML models (Logistic Regression and SVM)
 
-Author - Ajaya
->>>>>>> ffcc01d9c87b937019f22ea7ffd565951d972548
+Author - Sunayana
+
 
 
