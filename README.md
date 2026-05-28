@@ -1,7 +1,7 @@
 <<<<<<< HEAD
 
 # 🚀 Live Demo :   
-👉🏻 https://diabetes-prediction-fjxqbsdhi4jzup9fid87vn.streamlit.app/
+👉🏻 https://diabetes-prediction-rc9us66qzdoqhqt7gerdfx.streamlit.app/
 # Diabetes Prediction Project
 
 This project uses machine learning models (Logistic Regression and SVM) to predict diabetes based on health indicators like BMI, age, HbA1c, glucose level, and more.
